@@ -167,8 +167,8 @@ body::after {
   .header-logo img { height: 38px; width: auto; filter: brightness(1.15); }
   [data-theme="light"] .header-logo img { filter: none; }
   .nav { display: flex; gap: 28px; align-items: center; }
-  .nav a { font-size: 13px; font-weight: 400; color: var(--fg-dim); transition: color 0.2s, font-weight 0.2s; letter-spacing: 0.01em; }
-  .nav a:hover { color: var(--fg); font-weight: 600; }
+  .nav a { font-size: 13px; font-weight: 600; color: var(--fg-dim); transition: color 0.2s; letter-spacing: 0.01em; line-height: 48px; }
+  .nav a:hover { color: var(--fg); }
   .nav-actions { display: flex; gap: 12px; align-items: center; }
   .theme-btn {
     width: 36px; height: 36px; display: flex; align-items: center; justify-content: center;
