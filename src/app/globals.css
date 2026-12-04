@@ -271,7 +271,7 @@ body::after {
     border-bottom: 1px solid var(--glass-border);
   }
   .stats-grid-home {
-    max-width: var(--max); margin: 0 auto; padding: 0 var(--gutter);
+    max-width: 680px; margin: 0 auto; padding: 0 var(--gutter);
     display: flex; align-items: center; justify-content: center;
   }
   .stat-block-home {
@@ -713,7 +713,7 @@ body::after {
   [data-theme="light"] .inner-section--alt { background: rgba(0,0,0,0.02); }
 
   /* ── Stats Grid (Inner) ── */
-  .stats-grid-inner { max-width: var(--max); margin: 0 auto; padding: 40px var(--gutter); display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; text-align: center; }
+  .stats-grid-inner { max-width: 680px; margin: 0 auto; padding: 40px var(--gutter); display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; text-align: center; }
   .stat-block {
     background: var(--glass-bg);
     backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
