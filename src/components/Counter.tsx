@@ -13,10 +13,11 @@ export default function Counter({ value, suffix = "", plain = false }: { value: 
       if (!e.isIntersecting) return;
       io.disconnect();
       const t0 = performance.now();
-      const dur = 1800;
+      const dur = 2000;
       const tick = (t: number) => {
         const p = Math.min((t - t0) / dur, 1);
-        setN(Math.round(value * (1 - Math.pow(1 - p, 3))));
+        const eased = 1 - Math.pow(1 - p, 3);
+        setN(Math.round(value * eased));
         if (p < 1) requestAnimationFrame(tick);
       };
       requestAnimationFrame(tick);
@@ -24,5 +25,9 @@ export default function Counter({ value, suffix = "", plain = false }: { value: 
     io.observe(el);
     return () => io.disconnect();
   }, [value, isYear]);
-  return <span ref={ref}>{plain ? n : n.toLocaleString("en-US")}{suffix}</span>;
+  return (
+    <span ref={ref} style={{ fontVariantNumeric: "tabular-nums" }}>
+      {plain ? n : n.toLocaleString("en-US")}{suffix}
+    </span>
+  );
 }

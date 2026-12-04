@@ -16,11 +16,11 @@ export default function Home() {
       <section className="hero">
         <HeroVisual />
         <div className="hero-content">
-          <p className="hero-eyebrow">Established Since 1996</p>
+          <p className="hero-eyebrow hero-eyebrow--large">Since 1996</p>
           <h1><span>Commander</span> Group</h1>
           <div className="hero-btns">
             <Link href="/companies" className="btn btn-primary">Explore Our Businesses</Link>
-            <Link href="/companies" className="btn btn-secondary">Our Companies</Link>
+            <Link href="/companies/gharbeen/catalogue" className="btn btn-secondary">Our Products</Link>
           </div>
         </div>
         <div className="hero-scroll">
