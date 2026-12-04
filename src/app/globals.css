@@ -164,8 +164,7 @@ body::after {
     border-color: rgba(0,0,0,0.06);
     box-shadow: 0 4px 24px rgba(0,0,0,0.08);
   }
-  .header-logo img { height: 38px; width: auto; }
-  .header-logo img { filter: brightness(0) invert(1); }
+  .header-logo img { height: 38px; width: auto; filter: brightness(1.15); }
   [data-theme="light"] .header-logo img { filter: none; }
   .nav { display: flex; gap: 28px; align-items: center; }
   .nav a { font-size: 13px; font-weight: 400; color: var(--fg-dim); transition: color 0.2s, font-weight 0.2s; letter-spacing: 0.01em; }

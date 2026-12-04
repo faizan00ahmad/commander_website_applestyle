@@ -63,7 +63,7 @@ export default function Home() {
                     <span className="intro-highlight-label">Companies</span>
                   </div>
                   <div className="intro-highlight">
-                    <span className="intro-highlight-num">25+</span>
+                    <span className="intro-highlight-num">30+</span>
                     <span className="intro-highlight-label">Years</span>
                   </div>
                   <div className="intro-highlight">
