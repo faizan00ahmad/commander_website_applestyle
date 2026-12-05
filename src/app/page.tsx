@@ -5,8 +5,7 @@ import Reveal from "@/components/Reveal";
 import Counter from "@/components/Counter";
 import HeroVisual from "@/components/motion/HeroVisual";
 import LeaderSlider from "@/components/LeaderSlider";
-import ExploreProducts from "@/components/ExploreProducts";
-import SocialHighlights from "@/components/SocialHighlights";
+import SocialGallery from "@/components/SocialGallery";
 import { companies, stats, chairman } from "@/content/data";
 
 export default function Home() {
@@ -59,15 +58,15 @@ export default function Home() {
                 </p>
                 <div className="intro-highlights">
                   <div className="intro-highlight">
-                    <span className="intro-highlight-num">6</span>
+                    <span className="intro-highlight-num"><Counter value={6} /></span>
                     <span className="intro-highlight-label">Companies</span>
                   </div>
                   <div className="intro-highlight">
-                    <span className="intro-highlight-num">30+</span>
+                    <span className="intro-highlight-num"><Counter value={30} /></span>
                     <span className="intro-highlight-label">Years</span>
                   </div>
                   <div className="intro-highlight">
-                    <span className="intro-highlight-num">500+</span>
+                    <span className="intro-highlight-num"><Counter value={500} suffix="+" /></span>
                     <span className="intro-highlight-label">Team</span>
                   </div>
                 </div>
@@ -177,24 +176,21 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ── Explore Products ── */}
-      <ExploreProducts />
-
-      {/* ── Social Media Highlights ── */}
-      <section className="social-highlights">
+      {/* ── Social Media Gallery ── */}
+      <section className="social-gallery-section">
         <div className="container">
           <Reveal>
-            <div style={{ textAlign: "center", marginBottom: 8 }}>
+            <div style={{ textAlign: "center", marginBottom: 32 }}>
               <p className="intro-eyebrow">Follow Us</p>
               <h2 style={{ fontSize: "clamp(26px, 3.5vw, 38px)", fontWeight: 700, letterSpacing: "-0.02em" }}>
-                Social Media Highlights
+                Social Media Gallery
               </h2>
               <p style={{ fontSize: 16, color: "var(--fg-dim)", maxWidth: 520, margin: "12px auto 0", lineHeight: 1.6 }}>
                 Latest videos from our social media, field results, product demos, and farmer stories.
               </p>
             </div>
           </Reveal>
-          <SocialHighlights />
+          <SocialGallery />
         </div>
       </section>
 

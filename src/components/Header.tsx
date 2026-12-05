@@ -42,6 +42,12 @@ export default function Header() {
           <Link href="/contact" onClick={() => setOpen(false)}>Contact</Link>
         </nav>
         <div className="nav-actions">
+          <button className="search-btn" aria-label="Search" onClick={() => {
+            const el = document.querySelector<HTMLInputElement>('.product-search-input, .catalogue-search input');
+            if (el) { el.scrollIntoView({ behavior: 'smooth', block: 'center' }); el.focus(); }
+          }}>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+          </button>
           <button className="theme-btn" onClick={toggle} aria-label="Toggle theme">
             {theme === "dark" ? "☀" : "☾"}
           </button>

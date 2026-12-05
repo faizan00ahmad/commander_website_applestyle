@@ -21,7 +21,7 @@ export default function Counter({ value, suffix = "", plain = false }: { value: 
         if (p < 1) requestAnimationFrame(tick);
       };
       requestAnimationFrame(tick);
-    }, { threshold: 0.1 });
+    }, { threshold: 0.5 });
     io.observe(el);
     return () => io.disconnect();
   }, [value, isYear]);
