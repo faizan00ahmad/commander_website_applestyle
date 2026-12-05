@@ -994,7 +994,7 @@ body::after {
   .co-fact-value { display: block; font-size: 22px; font-weight: 800; color: var(--accent); letter-spacing: -0.02em; }
   .co-fact-label { display: block; font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--fg-dim); font-weight: 500; margin-top: 4px; }
   .co-intro-card {
-    display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start;
+    display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center;
     background: var(--glass-bg); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
     border: 1px solid var(--glass-border); border-radius: var(--radius);
     padding: 48px; overflow: hidden;
@@ -1011,7 +1011,7 @@ body::after {
   .co-intro-para { font-size: 15px; color: var(--fg-dim); line-height: 1.8; margin-bottom: 14px; }
   .co-intro-img { border-radius: var(--radius-sm); overflow: hidden; }
   .co-intro-img img { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: var(--radius-sm); }
-  .co-intro-img--logo { display: flex; align-items: center; justify-content: center; background: #fff; }
+  .co-intro-img--logo { display: flex; align-items: center; justify-content: center; background: #fff; align-self: stretch; }
   .co-intro-img--logo img { width: auto; height: auto; max-width: 70%; max-height: 70%; object-fit: contain; aspect-ratio: auto; mix-blend-mode: multiply; filter: brightness(1.12); }
   .co-products { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 20px; }
   .co-product-card {
