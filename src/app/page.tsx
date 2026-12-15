@@ -7,6 +7,7 @@ import HeroVisual from "@/components/motion/HeroVisual";
 import LeaderSlider from "@/components/LeaderSlider";
 import ExploreProducts from "@/components/ExploreProducts";
 import SocialCarousel from "@/components/SocialCarousel";
+import SocialGallery from "@/components/SocialGallery";
 import { companies, stats, chairman } from "@/content/data";
 
 export default function Home() {
@@ -16,11 +17,11 @@ export default function Home() {
       <section className="hero">
         <HeroVisual />
         <div className="hero-content">
-          <p className="hero-eyebrow">Established Since 1996</p>
+          <p className="hero-eyebrow hero-eyebrow--large">Since 1996</p>
           <h1><span>Commander</span> Group</h1>
           <div className="hero-btns">
             <Link href="/companies" className="btn btn-primary">Explore Our Businesses</Link>
-            <Link href="/companies" className="btn btn-secondary">Our Companies</Link>
+            <Link href="/companies/gharbeen/catalogue" className="btn btn-secondary">Our Products</Link>
           </div>
         </div>
         <div className="hero-scroll">
@@ -59,15 +60,15 @@ export default function Home() {
                 </p>
                 <div className="intro-highlights">
                   <div className="intro-highlight">
-                    <span className="intro-highlight-num">6</span>
+                    <span className="intro-highlight-num"><Counter value={6} /></span>
                     <span className="intro-highlight-label">Companies</span>
                   </div>
                   <div className="intro-highlight">
-                    <span className="intro-highlight-num">25+</span>
+                    <span className="intro-highlight-num"><Counter value={30} /></span>
                     <span className="intro-highlight-label">Years</span>
                   </div>
                   <div className="intro-highlight">
-                    <span className="intro-highlight-num">500+</span>
+                    <span className="intro-highlight-num"><Counter value={500} suffix="+" /></span>
                     <span className="intro-highlight-label">Team</span>
                   </div>
                 </div>

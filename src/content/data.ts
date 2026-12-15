@@ -111,6 +111,35 @@ export const companies: Company[] = [
     audiences: ["Farmers", "Agro-dealers", "Distributors", "Regional agricultural markets"],
   },
   {
+    slug: "mak-ag",
+    name: "MAK AG",
+    short: "MAK AG",
+    sector: "Agricultural Solutions",
+    theme: "agro",
+    logo: "/img/mak-ag-logo.png",
+    cover: "/img/commander-agro-10.jpg",
+    description: [
+      "A next-generation agri-solutions company bridging the gap between cutting-edge science and on-the-ground farming across Pakistan.",
+      "MAK AG delivers advanced crop-protection formulations, precision-agriculture consulting, and integrated pest-management programs tailored to South Asian conditions.",
+      "From soil health diagnostics to harvest optimization, we empower farmers with the tools and knowledge to grow more with less.",
+    ],
+    facts: [
+      { label: "Part of", value: "Commander Group" },
+      { label: "Focus", value: "Precision Agri" },
+      { label: "Reach", value: "All Pakistan" },
+    ],
+    products: [
+      { name: "Crop Protection", image: "/img/commander-agro-09.jpg" },
+      { name: "Growth Enhancers", image: "/img/commander-agro-10.jpg" },
+      { name: "Soil Solutions", image: "/img/commander-agro-11.jpg" },
+    ],
+    gallery: [],
+    mission: "To deliver quality agricultural products to farming communities through an efficient, responsive and well-connected distribution network. We are committed to strengthening dealer and customer relationships, supporting timely product access, maintaining professional service standards and contributing to a more productive and sustainable agricultural value chain.",
+    vision: "To become a trusted and progressive agricultural distribution company in Pakistan, recognized for dependable product availability, strong market reach and meaningful relationships with farmers, dealers and business partners.",
+    capabilities: ["Advanced crop-protection formulations", "Precision-agriculture consulting", "Integrated pest management", "Soil health diagnostics"],
+    audiences: ["Progressive farmers", "Agricultural consultants", "Institutional buyers"],
+  },
+  {
     slug: "gharbeen-seeds",
     name: "Gharbeen Seeds (Pvt) Ltd.",
     short: "Gharbeen Seeds",
@@ -140,35 +169,6 @@ export const companies: Company[] = [
     vision: "To contribute to an agricultural future where informed seed selection, dependable agricultural inputs and a commitment to quality help farmers establish stronger crops and unlock greater productive potential.",
     capabilities: ["Seed categories", "Quality approach", "Crop suitability", "Dealer access"],
     audiences: ["Growers", "Agricultural dealers", "Seed-sector partners"],
-  },
-  {
-    slug: "mak-ag",
-    name: "MAK AG",
-    short: "MAK AG",
-    sector: "Agricultural Solutions",
-    theme: "agro",
-    logo: "/img/mak-ag-logo.png",
-    cover: "/img/commander-agro-10.jpg",
-    description: [
-      "A next-generation agri-solutions company bridging the gap between cutting-edge science and on-the-ground farming across Pakistan.",
-      "MAK AG delivers advanced crop-protection formulations, precision-agriculture consulting, and integrated pest-management programs tailored to South Asian conditions.",
-      "From soil health diagnostics to harvest optimization, we empower farmers with the tools and knowledge to grow more with less.",
-    ],
-    facts: [
-      { label: "Part of", value: "Commander Group" },
-      { label: "Focus", value: "Precision Agri" },
-      { label: "Reach", value: "All Pakistan" },
-    ],
-    products: [
-      { name: "Crop Protection", image: "/img/commander-agro-09.jpg" },
-      { name: "Growth Enhancers", image: "/img/commander-agro-10.jpg" },
-      { name: "Soil Solutions", image: "/img/commander-agro-11.jpg" },
-    ],
-    gallery: [],
-    mission: "To deliver quality agricultural products to farming communities through an efficient, responsive and well-connected distribution network. We are committed to strengthening dealer and customer relationships, supporting timely product access, maintaining professional service standards and contributing to a more productive and sustainable agricultural value chain.",
-    vision: "To become a trusted and progressive agricultural distribution company in Pakistan, recognized for dependable product availability, strong market reach and meaningful relationships with farmers, dealers and business partners.",
-    capabilities: ["Advanced crop-protection formulations", "Precision-agriculture consulting", "Integrated pest management", "Soil health diagnostics"],
-    audiences: ["Progressive farmers", "Agricultural consultants", "Institutional buyers"],
   },
   {
     slug: "commander-petrogas",
@@ -265,7 +265,7 @@ export const chairman = {
       image: "/img/ceo.gif",
       paras: [
         "At Commander Petrogas, our ambition is to build an organization recognized for reliability, forward-thinking leadership and lasting customer relationships. In a rapidly changing business environment, success depends on our ability to anticipate market needs, respond decisively and consistently deliver on our commitments.",
-        "With more than two decades of experience across the pesticides and petrochemical industries, I have seen firsthand how innovation, disciplined execution and the early adoption of relevant technologies can transform businesses. My academic background in Business and Information Technology, including undergraduate studies in Australia and postgraduate studies in England, has further shaped my belief in combining sound business judgment with modern systems and data-driven decision-making.",
+        "With nearly three decades of experience across the pesticides and petrochemical industries, I have seen firsthand how innovation, disciplined execution and the early adoption of relevant technologies can transform businesses. My academic background in Business and Information Technology, including undergraduate studies in Australia and postgraduate studies in England, has further shaped my belief in combining sound business judgment with modern systems and data-driven decision-making.",
         "Our priorities are clear: operational excellence, a strong culture of accountability, the continuous development of our people and an unwavering focus on customer confidence. I believe that high-performing teams are built through open communication, mutual respect and a shared commitment to measurable results.",
         "As we advance, we will remain focused on strengthening our capabilities, pursuing responsible growth and creating enduring value for our customers, employees and stakeholders. Together, we aim to shape a resilient, innovative and trusted future for Commander Petrogas.",
       ],
@@ -301,10 +301,20 @@ export const testimonials = [
   { name: "Abdul Rehman", role: "Retailer, Faisalabad", text: "Commander Petrogas delivers on time, every time. In an industry full of supply gaps, their consistency has made them my most trusted energy partner." },
 ];
 
-export const videoTestimonials = [
-  { id: "2731135244007692", title: "Farmer Testimonial: Field Results" },
-  { id: "698635022663553", title: "Farmer Feedback: Crop Protection" },
-  { id: "3987702088130322", title: "Farmer Review: Product Performance" },
+export const socialHighlights = [
+  { id: "2299407660792251" },
+  { id: "1688699839590479" },
+  { id: "1401285121796334" },
+  { id: "3030880800585375" },
+  { id: "3071145966420863" },
+  { id: "1668867044938826" },
+  { id: "1437390338517983" },
+  { id: "2133701770567742" },
+  { id: "1365787202113269" },
+  { id: "2033444237284642" },
+  { id: "2731135244007692" },
+  { id: "698635022663553" },
+  { id: "3987702088130322" },
 ];
 
 export const socialGalleryVideos = [
@@ -321,8 +331,8 @@ export const socialGalleryVideos = [
 
 export const stats = [
   { value: 1996, label: "Year Established", plain: true },
-  { value: 25, suffix: "+", label: "Years of Trust" },
-  { value: 2, suffix: "", label: "Partners" },
+  { value: 30, suffix: "", label: "Years of Trust" },
+  { value: 3000, suffix: "+", label: "Retail Partners" },
 ];
 
 export const distributors = [
