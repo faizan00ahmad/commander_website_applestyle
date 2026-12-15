@@ -307,6 +307,18 @@ export const videoTestimonials = [
   { id: "3987702088130322", title: "Farmer Review: Product Performance" },
 ];
 
+export const socialGalleryVideos = [
+  { id: "2731135244007692", title: "Cotton Field Results", category: "Field" },
+  { id: "698635022663553", title: "Crop Protection Demo", category: "Field" },
+  { id: "3987702088130322", title: "Wheat Field Trial", category: "Field" },
+  { id: "2731135244007692", title: "Dealer Conference 2026", category: "Events" },
+  { id: "698635022663553", title: "Annual Farmer Meet", category: "Events" },
+  { id: "3987702088130322", title: "Product Launch Event", category: "Events" },
+  { id: "2731135244007692", title: "Farmer Success Story", category: "Farmer" },
+  { id: "698635022663553", title: "Farmer Feedback", category: "Farmer" },
+  { id: "3987702088130322", title: "Farmer Review", category: "Farmer" },
+];
+
 export const stats = [
   { value: 1996, label: "Year Established", plain: true },
   { value: 25, suffix: "+", label: "Years of Trust" },
