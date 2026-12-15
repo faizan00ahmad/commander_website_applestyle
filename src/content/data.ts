@@ -35,7 +35,7 @@ export type Company = {
   products: { name: string; image: string }[];
   gallery: string[];
   comingSoon?: boolean;
-  capabilities?: string[];
+  capabilities?: { title: string; desc: string }[];
   audiences?: string[];
   mission?: string;
   vision?: string;
@@ -77,7 +77,11 @@ export const companies: Company[] = [
     gallery: agro,
     mission: "To transform technical knowledge and quality-driven manufacturing capabilities into dependable agrochemical solutions through responsible sourcing, disciplined formulation processes and continuous operational improvement. We strive to strengthen Pakistan's agricultural value chain by delivering consistent product quality, fostering long-term partnerships with international principals and distributors and upholding high standards of professionalism, reliability and industrial excellence.",
     vision: "To be a leading force in Pakistan's agrochemical industry, recognized for technical expertise, manufacturing excellence and the development of reliable crop protection formulations that support agricultural productivity and industry advancement.",
-    capabilities: ["Pioneering Agrochemical Operations", "State-of-the-Art Production Facilities", "Research & Formulation Excellence"],
+    capabilities: [
+      { title: "Pioneering Agrochemical Operations", desc: "Leading Pakistan's crop-protection manufacturing since 1996 with liquid, powder and granular formulation lines." },
+      { title: "State-of-the-Art Production Facilities", desc: "15-hectare industrial campus with advanced architecture, modern machinery and ISO 17025-certified laboratories." },
+      { title: "Research & Formulation Excellence", desc: "Bridging technical sourcing and market-ready solutions through continuous R&D and disciplined formulation processes." },
+    ],
     audiences: ["Importers & international principals", "Agricultural distributors", "Institutional buyers"],
   },
   {
@@ -107,7 +111,13 @@ export const companies: Company[] = [
     gallery: gharbeenImgs,
     mission: "To connect agricultural solutions with the people and fields where their value is realized, making crop protection accessible, understandable and relevant to every grower's needs.",
     vision: "To become the most trusted agricultural distribution brand in Pakistan, building the commercial bridge between innovation and farmer adoption through channel reach, field engagement and product education.",
-    capabilities: ["Dealer relationships", "Field sales", "Farmer engagement", "Product awareness", "Crop nutrition & soil-support portfolio"],
+    capabilities: [
+      { title: "Dealer Relationships", desc: "Building and maintaining a trusted network of agricultural dealers and distributors across Pakistan." },
+      { title: "Field Sales", desc: "On-the-ground sales teams connecting crop-protection solutions to regional agricultural markets." },
+      { title: "Farmer Engagement", desc: "Educating farmers at their doorstep, delivering knowledge alongside every product." },
+      { title: "Product Awareness", desc: "Making agricultural solutions accessible, understandable and relevant to growers' needs." },
+      { title: "Crop Nutrition & Soil-Support Portfolio", desc: "A comprehensive range covering fungicides, herbicides, insecticides, crop nutrition and soil conditioners." },
+    ],
     audiences: ["Farmers", "Agro-dealers", "Distributors", "Regional agricultural markets"],
   },
   {
@@ -136,7 +146,12 @@ export const companies: Company[] = [
     gallery: [],
     mission: "To deliver quality agricultural products to farming communities through an efficient, responsive and well-connected distribution network. We are committed to strengthening dealer and customer relationships, supporting timely product access, maintaining professional service standards and contributing to a more productive and sustainable agricultural value chain.",
     vision: "To become a trusted and progressive agricultural distribution company in Pakistan, recognized for dependable product availability, strong market reach and meaningful relationships with farmers, dealers and business partners.",
-    capabilities: ["Advanced crop-protection formulations", "Precision-agriculture consulting", "Integrated pest management", "Soil health diagnostics"],
+    capabilities: [
+      { title: "Advanced Crop-Protection Formulations", desc: "Delivering next-generation agrochemical products tailored to South Asian growing conditions." },
+      { title: "Precision-Agriculture Consulting", desc: "Data-driven advisory services helping farmers optimise inputs and maximise yields." },
+      { title: "Integrated Pest Management", desc: "Holistic pest-control programs combining chemical, biological and cultural strategies." },
+      { title: "Soil Health Diagnostics", desc: "From soil analysis to harvest optimisation, empowering farmers with actionable insights." },
+    ],
     audiences: ["Progressive farmers", "Agricultural consultants", "Institutional buyers"],
   },
   {
@@ -167,7 +182,12 @@ export const companies: Company[] = [
     gallery: [],
     mission: "To develop a trusted seed-focused enterprise guided by product suitability, quality-conscious practices, agricultural understanding and meaningful relationships with growers and industry partners. Our ambition is to support confident planting decisions, encourage responsible agricultural development and create long-term value for farming communities through a customer-focused approach.",
     vision: "To contribute to an agricultural future where informed seed selection, dependable agricultural inputs and a commitment to quality help farmers establish stronger crops and unlock greater productive potential.",
-    capabilities: ["Seed categories", "Quality approach", "Crop suitability", "Dealer access"],
+    capabilities: [
+      { title: "Seed Categories", desc: "Wheat, cotton, rice and maize seed varieties engineered for Pakistan's diverse agro-ecological zones." },
+      { title: "Quality Approach", desc: "Rigorous sourcing arrangements and quality procedures ensuring proven field performance." },
+      { title: "Crop Suitability", desc: "Seeds selected for higher yields, stronger disease resistance and climate adaptability." },
+      { title: "Dealer Access", desc: "Nationwide distribution through a growing network of agricultural dealers and partners." },
+    ],
     audiences: ["Growers", "Agricultural dealers", "Seed-sector partners"],
   },
   {
@@ -198,7 +218,12 @@ export const companies: Company[] = [
     gallery: petro,
     mission: "To deliver dependable LPG storage, handling, cylinder filling and distribution services through responsible operations, infrastructure efficiency, disciplined safety practices and consistent service quality. We are committed to strengthening our distribution relationships, supporting commercial and domestic energy needs and creating long-term value through operational reliability, customer confidence and continuous improvement.",
     vision: "To be a trusted and progressive enterprise in Pakistan's LPG sector, recognized for operational integrity, dependable energy services and a commitment to supporting the evolving energy requirements of households, commerce and industry.",
-    capabilities: ["LPG storage & handling", "Domestic & commercial cylinder filling", "Distribution coordination", "Operational safety focus"],
+    capabilities: [
+      { title: "LPG Storage & Handling", desc: "Large-scale infrastructure with 300 MT daily capacity for safe and efficient LPG operations." },
+      { title: "Domestic & Commercial Cylinder Filling", desc: "Serving households and businesses with reliable, quality-checked LPG cylinder supply." },
+      { title: "Distribution Coordination", desc: "Strengthening supply-chain relationships to ensure timely product availability across the region." },
+      { title: "Operational Safety Focus", desc: "Pakistan's only LPG facility with both ISO 9000 and ISO 14000 certifications." },
+    ],
     audiences: ["LPG distributors", "Hospitality & commercial buyers", "Domestic supply channels"],
   },
   {
@@ -228,7 +253,11 @@ export const companies: Company[] = [
     gallery: [],
     mission: "To pursue sustainable business opportunities through disciplined strategic planning, responsible commercial practices and enduring partnerships. As part of Commander Group, we aspire to build a strong foundation for future growth, create meaningful stakeholder value and contribute to the continued development of Pakistan's energy economy.",
     vision: "To establish a respected and forward-looking presence in Pakistan's energy sector, recognized for strategic vision, responsible enterprise development, commercial integrity and a commitment to long-term progress.",
-    capabilities: ["Petrochemical Solutions", "Global Sourcing & Supply Chain Excellence", "Industrial Chemical Solutions"],
+    capabilities: [
+      { title: "Petrochemical Solutions", desc: "Sourcing and supply of chemical solutions for Pakistan's growing industrial processing sector." },
+      { title: "Global Sourcing & Supply Chain Excellence", desc: "Connecting international markets with domestic industrial demand through efficient logistics." },
+      { title: "Industrial Chemical Solutions", desc: "Expanding market access and improving supply-chain efficiency for chemical processing industries." },
+    ],
     audiences: ["Energy-sector counterparties", "Prospective partners", "Institutional investors"],
   },
 ];

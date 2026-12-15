@@ -183,10 +183,11 @@ export default function CompanyPage({ params }: { params: { slug: string } }) {
             </Reveal>
             <div className="cap-grid">
               {co.capabilities.map((cap, i) => (
-                <Reveal key={cap}>
+                <Reveal key={cap.title}>
                   <div className="cap-card">
                     <span className="cap-num">{String(i + 1).padStart(2, "0")}</span>
-                    <h4>{cap}</h4>
+                    <h4>{cap.title}</h4>
+                    <p>{cap.desc}</p>
                   </div>
                 </Reveal>
               ))}
