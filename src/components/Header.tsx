@@ -4,6 +4,19 @@ import Link from "next/link";
 import { asset } from "@/lib/asset";
 import { companies } from "@/content/data";
 
+const subMenuItems: Record<string, { label: string; slug: string }[]> = {
+  gharbeen: [
+    { label: "Insecticides", slug: "insecticides" },
+    { label: "Fungicides", slug: "fungicides" },
+    { label: "Herbicides", slug: "herbicides" },
+  ],
+  "mak-ag": [
+    { label: "Crop Protection", slug: "crop-protection" },
+    { label: "Growth Enhancers", slug: "growth-enhancers" },
+    { label: "Soil Solutions", slug: "soil-solutions" },
+  ],
+};
+
 export default function Header() {
   const [open, setOpen] = useState(false);
   const [theme, setTheme] = useState("dark");
@@ -31,9 +44,24 @@ export default function Header() {
           <div className="dd">
             <Link href="/companies" onClick={() => setOpen(false)}>Companies</Link>
             <div className="dd-menu">
-              {companies.map((c) => (
-                <Link key={c.slug} href={`/companies/${c.slug}`} data-company={c.slug} onClick={() => setOpen(false)}>{c.short}</Link>
-              ))}
+              {companies.map((c) => {
+                const subs = subMenuItems[c.slug];
+                if (subs) {
+                  return (
+                    <div key={c.slug} className="dd-sub">
+                      <Link href={`/companies/${c.slug}`} data-company={c.slug} onClick={() => setOpen(false)}>{c.short}</Link>
+                      <div className="dd-sub-menu">
+                        {subs.map((s) => (
+                          <Link key={s.slug} href={`/companies/${c.slug}/${s.slug}`} onClick={() => setOpen(false)}>{s.label}</Link>
+                        ))}
+                      </div>
+                    </div>
+                  );
+                }
+                return (
+                  <Link key={c.slug} href={`/companies/${c.slug}`} data-company={c.slug} onClick={() => setOpen(false)}>{c.short}</Link>
+                );
+              })}
             </div>
           </div>
           <Link href="/leadership" onClick={() => setOpen(false)}>Leadership</Link>
