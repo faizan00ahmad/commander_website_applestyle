@@ -164,13 +164,16 @@ body::after {
     border-color: rgba(0,0,0,0.06);
     box-shadow: 0 4px 24px rgba(0,0,0,0.08);
   }
-  .header-logo img { height: 40px; width: auto; filter: brightness(1.15); }
-  [data-theme="light"] .header-logo img { filter: none; }
-  [data-theme="dark"] .header-logo img {
-    filter: drop-shadow(0 0 6px rgba(255,255,255,0.35));
+  .header-logo {
+    border-radius: 50%; background: #fff;
+    display: flex; align-items: center; justify-content: center;
+    padding: 6px; box-shadow: 0 2px 12px rgba(0,0,0,0.12);
+    flex-shrink: 0;
   }
+  .header-logo img { height: 40px; width: auto; filter: none; }
   .nav { display: flex; gap: 6px; align-items: center; }
   .nav a { font-size: 13px; font-weight: 600; color: var(--fg-dim); transition: color 0.2s, background 0.2s, transform 0.2s; letter-spacing: 0.01em; line-height: 56px; padding: 0 14px; border-radius: 999px; }
+  [data-theme="dark"] .nav a { color: #fff; }
   .nav a:hover { color: var(--fg); background: rgba(255,255,255,0.1); transform: scale(1.05); }
   [data-theme="light"] .nav a:hover { background: rgba(0,0,0,0.05); }
   .search-btn {
