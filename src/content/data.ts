@@ -308,15 +308,15 @@ export const videoTestimonials = [
 ];
 
 export const socialGalleryVideos = [
-  { id: "2731135244007692", title: "Cotton Field Results", category: "Field" },
-  { id: "698635022663553", title: "Crop Protection Demo", category: "Field" },
-  { id: "3987702088130322", title: "Wheat Field Trial", category: "Field" },
+  { id: "2731135244007692", title: "Cotton Field Results", category: "Field Results" },
+  { id: "698635022663553", title: "Crop Protection Demo", category: "Field Results" },
+  { id: "3987702088130322", title: "Wheat Field Trial", category: "Field Results" },
   { id: "2731135244007692", title: "Dealer Conference 2026", category: "Events" },
   { id: "698635022663553", title: "Annual Farmer Meet", category: "Events" },
   { id: "3987702088130322", title: "Product Launch Event", category: "Events" },
-  { id: "2731135244007692", title: "Farmer Success Story", category: "Farmer" },
-  { id: "698635022663553", title: "Farmer Feedback", category: "Farmer" },
-  { id: "3987702088130322", title: "Farmer Review", category: "Farmer" },
+  { id: "2731135244007692", title: "Farmer Success Story", category: "Farmer Stories" },
+  { id: "698635022663553", title: "Farmer Feedback", category: "Farmer Stories" },
+  { id: "3987702088130322", title: "Farmer Review", category: "Farmer Stories" },
 ];
 
 export const stats = [

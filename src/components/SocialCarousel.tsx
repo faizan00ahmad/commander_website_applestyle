@@ -2,7 +2,7 @@
 import React, { useState, useEffect, useCallback, useRef } from "react";
 import { socialGalleryVideos } from "@/content/data";
 
-const CATEGORIES = ["Field", "Events", "Farmer"] as const;
+const CATEGORIES = ["Field Results", "Events", "Farmer Stories"] as const;
 const AUTO_INTERVAL = 4000;
 
 export default function SocialCarousel() {
