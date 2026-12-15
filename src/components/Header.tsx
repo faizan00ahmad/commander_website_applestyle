@@ -4,17 +4,23 @@ import Link from "next/link";
 import { asset } from "@/lib/asset";
 import { companies } from "@/content/data";
 
-const subMenuItems: Record<string, { label: string; slug: string }[]> = {
-  gharbeen: [
-    { label: "Insecticides", slug: "insecticides" },
-    { label: "Fungicides", slug: "fungicides" },
-    { label: "Herbicides", slug: "herbicides" },
-  ],
-  "mak-ag": [
-    { label: "Crop Protection", slug: "crop-protection" },
-    { label: "Growth Enhancers", slug: "growth-enhancers" },
-    { label: "Soil Solutions", slug: "soil-solutions" },
-  ],
+const categoryItems = [
+  { label: "Fungicide", slug: "fungicide" },
+  { label: "Herbicide", slug: "herbicide" },
+  { label: "Insecticide", slug: "insecticide" },
+  { label: "Crop Nutrition", slug: "crop-nutrition" },
+  { label: "Soil Conditioner", slug: "soil-conditioner" },
+];
+
+const subMenuItems: Record<string, { label: string; href: string }[]> = {
+  gharbeen: categoryItems.map((c) => ({
+    label: c.label,
+    href: `/companies/gharbeen/catalogue#${c.slug}`,
+  })),
+  "mak-ag": categoryItems.map((c) => ({
+    label: c.label,
+    href: `/companies/mak-ag/catalogue/${c.slug}`,
+  })),
 };
 
 export default function Header() {
@@ -52,7 +58,7 @@ export default function Header() {
                       <Link href={`/companies/${c.slug}`} data-company={c.slug} onClick={() => setOpen(false)}>{c.short}</Link>
                       <div className="dd-sub-menu">
                         {subs.map((s) => (
-                          <Link key={s.slug} href={`/companies/${c.slug}/${s.slug}`} onClick={() => setOpen(false)}>{s.label}</Link>
+                          <Link key={s.href} href={s.href} onClick={() => setOpen(false)}>{s.label}</Link>
                         ))}
                       </div>
                     </div>

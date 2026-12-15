@@ -36,7 +36,7 @@ export default function CatalogueGrid({ query = "" }: { query?: string }) {
         const items = gharbeenProducts.filter((p) => p.category === cat);
         if (items.length === 0) return null;
         return (
-          <div key={cat} style={{ marginBottom: 56 }}>
+          <div key={cat} id={cat.toLowerCase().replace(/\s+/g, "-")} style={{ marginBottom: 56 }}>
             <Reveal>
               <div className="catalogue-preview-header">
                 <h3><HighlightText text={cat} query={q} /></h3>
