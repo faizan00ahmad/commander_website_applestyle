@@ -164,13 +164,8 @@ body::after {
     border-color: rgba(0,0,0,0.06);
     box-shadow: 0 4px 24px rgba(0,0,0,0.08);
   }
-  .header-logo {
-    border-radius: 50%; background: #fff;
-    display: flex; align-items: center; justify-content: center;
-    padding: 6px; box-shadow: 0 2px 12px rgba(0,0,0,0.12);
-    flex-shrink: 0;
-  }
-  .header-logo img { height: 40px; width: auto; filter: none; }
+  .header-logo img { height: 40px; width: auto; filter: brightness(1.15); }
+  [data-theme="light"] .header-logo img { filter: none; }
   .nav { display: flex; gap: 6px; align-items: center; }
   .nav a { font-size: 13px; font-weight: 600; color: var(--fg-dim); transition: color 0.2s, background 0.2s, transform 0.2s; letter-spacing: 0.01em; line-height: 56px; padding: 0 14px; border-radius: 999px; }
   [data-theme="dark"] .nav a { color: #fff; }
