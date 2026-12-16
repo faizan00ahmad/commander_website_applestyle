@@ -12,10 +12,8 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" data-theme="light" suppressHydrationWarning>
-      <head>
-        <script dangerouslySetInnerHTML={{ __html: `try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}` }} />
-      </head>
+    <html lang="en" data-theme="dark">
+      <head />
       <body>
         <div className="ambient-mesh" />
         <a className="sr-only" href="#main">Skip to content</a>

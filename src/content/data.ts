@@ -60,7 +60,7 @@ export const companies: Company[] = [
     cover: "/img/commander-agro-02.jpg",
     tagline: "Agricultural Excellence. Driven by Innovation.",
     description: [
-      "An industry driven by extensive research & innovation through state-of-the-art production facilities, advanced industrial architecture, and modern machinery.",
+      "Pioneering agrochemical industry driven by extensive research and innovation through state-of-the-art production facilities, advanced industrial architecture and modern machinery.",
       "Its established liquid, powder and granular formulation capabilities help bridge technical inputs and market-ready agricultural solutions.",
       "From technical sourcing to formulated crop protection, Commander Agro brings industrial capability to the heart of Pakistan's agricultural value chain.",
     ],
@@ -232,7 +232,7 @@ export const companies: Company[] = [
     cover: "/img/petrogas-05.jpg",
     tagline: "Connecting Global Resources with Industrial Excellence.",
     description: [
-      "Connecting global markets with industrial demand through the sourcing and supply of chemical solutions.",
+      "Connecting global markets with industrial demand through the sourcing and supply of industrial solvents and chemical solutions.",
       "A disciplined, forward-looking company positioned to capitalize on opportunities across Pakistan's evolving industrial landscape.",
       "We are committed to expanding market access, improving supply-chain efficiency, and delivering sustainable solutions for Pakistan's rapidly growing chemical processing industries.",
     ],
@@ -250,7 +250,7 @@ export const companies: Company[] = [
     mission: "To pursue sustainable business opportunities through disciplined strategic planning, responsible commercial practices and enduring partnerships. As part of Commander Group, we aspire to build a strong foundation for future growth, create meaningful stakeholder value and contribute to the continued development of Pakistan's energy economy.",
     vision: "To establish a respected and forward-looking presence in Pakistan's energy sector, recognized for strategic vision, responsible enterprise development, commercial integrity and a commitment to long-term progress.",
     capabilities: [
-      { title: "Petrochemical Solutions", desc: "Specializing in the sourcing, trading, and supply of industrial solvents, to meet the diverse requirements of manufacturing and chemical processing industries." },
+      { title: "Industrial Petrochemical Solutions", desc: "Specializing in the sourcing, trading, and supply of industrial solvents, to meet the diverse requirements of manufacturing and chemical processing industries." },
       { title: "Global Sourcing & Supply Chain Excellence", desc: "Connecting international chemical markets with domestic industrial requirements through strategic sourcing, efficient supply chain management, and dependable business partnerships." },
       { title: "Industrial Chemical Solutions", desc: "Delivering quality-focused chemical and solvent solutions tailored to the requirements of agrochemical formulation, paints, coatings, and other industrial manufacturing sectors." },
     ],
