@@ -1,20 +1,29 @@
 "use client";
 import React, { useState, useEffect, useCallback, useRef } from "react";
-import { socialGalleryVideos } from "@/content/data";
+import { socialGalleryVideos, socialHighlights } from "@/content/data";
 
-const CATEGORIES = ["Field Results", "Events", "Farmer Stories"] as const;
+const typeMap: Record<string, string> = Object.fromEntries(
+  socialHighlights.map((v) => [v.id, v.type]),
+);
+
+function fbEmbed(id: string, w: number, autoplay = false) {
+  const path = typeMap[id] === "video"
+    ? `https://www.facebook.com/COMMANDERGROUPMULTAN/videos/${id}/`
+    : `https://www.facebook.com/reel/${id}/`;
+  return `https://www.facebook.com/plugins/video.php?href=${encodeURIComponent(path)}&show_text=false&width=${w}${autoplay ? "&autoplay=true" : ""}`;
+}
+
+const CATEGORIES = ["Group Documentary", "Field Results", "Events"] as const;
 const AUTO_INTERVAL = 4000;
 
 export default function SocialCarousel() {
-  const [activeCategory, setActiveCategory] = useState<string | null>(null);
+  const [activeCategory, setActiveCategory] = useState<string>(CATEGORIES[0]);
   const [currentIndex, setCurrentIndex] = useState(0);
   const [playing, setPlaying] = useState(false);
   const [autoPaused, setAutoPaused] = useState(false);
   const autoRef = useRef<ReturnType<typeof setInterval> | null>(null);
 
-  const filtered = activeCategory
-    ? socialGalleryVideos.filter((v) => v.category === activeCategory)
-    : socialGalleryVideos;
+  const filtered = socialGalleryVideos.filter((v) => v.category === activeCategory);
 
   const total = filtered.length;
 
@@ -70,17 +79,11 @@ export default function SocialCarousel() {
             Social Media <span>Gallery</span>
           </h2>
           <p className="sc-desc">
-            Latest videos from our social media — field results, events, and farmer stories.
+            Latest videos from our social media — group documentary, field results, and events.
           </p>
         </div>
 
         <div className="sc-categories">
-          <button
-            className={activeCategory === null ? "active" : ""}
-            onClick={() => setActiveCategory(null)}
-          >
-            All Videos
-          </button>
           {CATEGORIES.map((cat) => (
             <button
               key={cat}
@@ -106,7 +109,7 @@ export default function SocialCarousel() {
                   aria-label={item.title}
                 >
                   <iframe
-                    src={`https://www.facebook.com/plugins/video.php?href=https://www.facebook.com/reel/${item.id}/&show_text=false&width=400`}
+                    src={fbEmbed(item.id, 400)}
                     allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
                     allowFullScreen
                     loading="lazy"
@@ -127,7 +130,7 @@ export default function SocialCarousel() {
           {playing && (
             <div className="sc-player">
               <iframe
-                src={`https://www.facebook.com/plugins/video.php?href=https://www.facebook.com/reel/${current?.id}/&show_text=false&width=600&autoplay=true`}
+                src={fbEmbed(current?.id ?? "", 600, true)}
                 allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
                 allowFullScreen
                 title={current?.title}

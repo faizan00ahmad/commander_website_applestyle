@@ -1,30 +1,22 @@
 "use client";
 
 import { useState } from "react";
-import { socialHighlights } from "@/content/data";
+import { socialHighlights, socialGalleryVideos } from "@/content/data";
 
-const videoTitles: Record<string, string> = {
-  "2299407660792251": "Dealer Conference 2026",
-  "1688699839590479": "Commander Group Overview",
-  "1401285121796334": "Field Results Showcase",
-  "3030880800585375": "Product Demo: Herbicides",
-  "3071145966420863": "Farmer Success Story",
-  "1668867044938826": "Gharbeen Distribution Network",
-  "1437390338517983": "Commander Agro Facility Tour",
-  "2133701770567742": "Crop Protection Solutions",
-  "1365787202113269": "MAK AG Innovation",
-  "2033444237284642": "Seed Quality Standards",
-  "2731135244007692": "LPG Operations",
-  "698635022663553": "Community Impact",
-  "3987702088130322": "Annual Review Highlights",
-};
+const videoTitles: Record<string, string> = Object.fromEntries(
+  socialGalleryVideos.map((v) => [v.id, v.title]),
+);
 
 export default function SocialGallery() {
   const videos = socialHighlights.slice(0, 6);
   const [active, setActive] = useState(0);
 
-  const embedUrl = (id: string, w: number, h: number) =>
-    `https://www.facebook.com/plugins/video.php?href=https://www.facebook.com/reel/${id}/&show_text=false&width=${w}&height=${h}`;
+  const embedUrl = (v: (typeof socialHighlights)[number], w: number, h: number) => {
+    const path = v.type === "video"
+      ? `https://www.facebook.com/COMMANDERGROUPMULTAN/videos/${v.id}/`
+      : `https://www.facebook.com/reel/${v.id}/`;
+    return `https://www.facebook.com/plugins/video.php?href=${encodeURIComponent(path)}&show_text=false&width=${w}&height=${h}`;
+  };
 
   return (
     <div className="sg-layout">
@@ -32,7 +24,7 @@ export default function SocialGallery() {
         <div className="sg-player-screen">
           <iframe
             key={videos[active].id}
-            src={embedUrl(videos[active].id, 640, 360)}
+            src={embedUrl(videos[active], 640, 360)}
             allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
             allowFullScreen
             title="Social media video player"
@@ -58,7 +50,7 @@ export default function SocialGallery() {
               <span className="sg-item-num">{i + 1}</span>
               <div className="sg-item-thumb">
                 <iframe
-                  src={embedUrl(v.id, 160, 90)}
+                  src={embedUrl(v, 160, 90)}
                   tabIndex={-1}
                   loading="lazy"
                   title={`Thumbnail ${i + 1}`}

@@ -327,31 +327,31 @@ export const testimonials = [
 ];
 
 export const socialHighlights = [
-  { id: "2299407660792251" },
-  { id: "1688699839590479" },
-  { id: "1401285121796334" },
-  { id: "3030880800585375" },
-  { id: "3071145966420863" },
-  { id: "1668867044938826" },
-  { id: "1437390338517983" },
-  { id: "2133701770567742" },
-  { id: "1365787202113269" },
-  { id: "2033444237284642" },
-  { id: "2731135244007692" },
-  { id: "698635022663553" },
-  { id: "3987702088130322" },
+  { id: "1124329853811618", type: "reel" as const },
+  { id: "2352682908900947", type: "reel" as const },
+  { id: "3071145966420863", type: "reel" as const },
+  { id: "3030880800585375", type: "reel" as const },
+  { id: "1996296641156515", type: "video" as const },
+  { id: "862044446773690", type: "video" as const },
+  { id: "2689405191420109", type: "video" as const },
+  { id: "2472767463219324", type: "reel" as const },
+  { id: "28109537778658725", type: "reel" as const },
+  { id: "1098516726115685", type: "reel" as const },
+  { id: "1061133076720852", type: "reel" as const },
 ];
 
 export const socialGalleryVideos = [
-  { id: "2731135244007692", title: "Cotton Field Results", category: "Field Results" },
-  { id: "698635022663553", title: "Crop Protection Demo", category: "Field Results" },
-  { id: "3987702088130322", title: "Wheat Field Trial", category: "Field Results" },
-  { id: "2731135244007692", title: "Dealer Conference 2026", category: "Events" },
-  { id: "698635022663553", title: "Annual Farmer Meet", category: "Events" },
-  { id: "3987702088130322", title: "Product Launch Event", category: "Events" },
-  { id: "2731135244007692", title: "Farmer Success Story", category: "Farmer Stories" },
-  { id: "698635022663553", title: "Farmer Feedback", category: "Farmer Stories" },
-  { id: "3987702088130322", title: "Farmer Review", category: "Farmer Stories" },
+  { id: "1996296641156515", title: "Farmer Saleem — Specter Plus", category: "Field Results" },
+  { id: "862044446773690", title: "Farmer — Stud Seed Treatment", category: "Field Results" },
+  { id: "2689405191420109", title: "Farmer Shehbaz Khan — Products", category: "Field Results" },
+  { id: "2472767463219324", title: "Farmer Yousuf — Kingo & Zulu", category: "Field Results" },
+  { id: "28109537778658725", title: "Zulu Zinelys — Rice Crop", category: "Field Results" },
+  { id: "1098516726115685", title: "Farmer Feedback", category: "Field Results" },
+  { id: "1061133076720852", title: "Farmer Saleem — Cotton Field", category: "Field Results" },
+  { id: "1124329853811618", title: "Dealer Conference 2026", category: "Events" },
+  { id: "2352682908900947", title: "Pakistan Agriculture Show Day 1", category: "Events" },
+  { id: "3071145966420863", title: "Agriculture Show Day 2 Highlights", category: "Events" },
+  { id: "3030880800585375", title: "Agriculture Show Day 2 — Awards", category: "Events" },
 ];
 
 export const stats = [
