@@ -58,7 +58,7 @@ export const companies: Company[] = [
     theme: "agro",
     logo: "/img/commander-agro-logo.png",
     cover: "/img/commander-agro-02.jpg",
-    tagline: "Agricultural Excellence. Driven by Innovation",
+    tagline: "Agricultural Excellence. Driven by Innovation.",
     description: [
       "An industry driven by extensive research & innovation through state-of-the-art production facilities, advanced industrial architecture, and modern machinery.",
       "Its established liquid, powder and granular formulation capabilities help bridge technical inputs and market-ready agricultural solutions.",
@@ -92,7 +92,7 @@ export const companies: Company[] = [
     theme: "gharbeen",
     logo: "/img/gharbeen-logo.png",
     cover: "/img/Armata.jpg",
-    tagline: "From Product Innovation to Farmer Adoption",
+    tagline: "From Product Innovation to Farmer Adoption.",
     description: [
       "Established in 2011, Gharbeen (Pvt.) Ltd. is the market-facing agricultural business of Commander Group. It builds the commercial bridge between agricultural products and farming communities through distribution relationships, field engagement, product education and market development.",
       "Its proposition is not simply selling inputs, but making agricultural solutions accessible, understandable and relevant to growers' needs.",
@@ -232,7 +232,7 @@ export const companies: Company[] = [
     theme: "energy",
     logo: "/img/rafco-energy-logo.png",
     cover: "/img/petrogas-05.jpg",
-    tagline: "Connecting Global Resources with Industrial Excellence",
+    tagline: "Connecting Global Resources with Industrial Excellence.",
     description: [
       "Connecting global markets with industrial demand through the sourcing and supply of chemical solutions.",
       "A disciplined, forward-looking company positioned to capitalize on opportunities across Pakistan's evolving industrial landscape.",
