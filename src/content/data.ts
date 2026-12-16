@@ -205,9 +205,7 @@ export const companies: Company[] = [
     ],
     facts: [
       { label: "Established", value: "2017" },
-      { label: "Daily capacity", value: "300 MT" },
       { label: "Certifications", value: "ISO 9000 & 14000" },
-      { label: "Revenue", value: "PKR 2.1B" },
     ],
     products: [
       { name: "LPG Cylinders", image: "/img/petrogas.jpg" },

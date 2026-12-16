@@ -45,36 +45,36 @@ export default function Header() {
           <img src={asset("/img/commander-logo.png")} alt="Commander Group" />
         </Link>
         <div className="header-nav-pill">
-          <nav className={`nav${open ? " open" : ""}`}>
-            <Link href="/" onClick={() => setOpen(false)}>Home</Link>
-            <Link href="/about" onClick={() => setOpen(false)}>About</Link>
+          <nav className="nav nav-desktop">
+            <Link href="/">Home</Link>
+            <Link href="/about">About</Link>
             <div className="dd">
-              <Link href="/companies" onClick={() => setOpen(false)}>Companies</Link>
+              <Link href="/companies">Companies</Link>
               <div className="dd-menu">
                 {companies.map((c) => {
                   const subs = subMenuItems[c.slug];
                   if (subs) {
                     return (
                       <div key={c.slug} className="dd-sub">
-                        <Link href={`/companies/${c.slug}`} data-company={c.slug} onClick={() => setOpen(false)}>{c.short}</Link>
+                        <Link href={`/companies/${c.slug}`} data-company={c.slug}>{c.short}</Link>
                         <div className="dd-sub-menu">
                           {subs.map((s) => (
-                            <Link key={s.href} href={s.href} onClick={() => setOpen(false)}>{s.label}</Link>
+                            <Link key={s.href} href={s.href}>{s.label}</Link>
                           ))}
                         </div>
                       </div>
                     );
                   }
                   return (
-                    <Link key={c.slug} href={`/companies/${c.slug}`} data-company={c.slug} onClick={() => setOpen(false)}>{c.short}</Link>
+                    <Link key={c.slug} href={`/companies/${c.slug}`} data-company={c.slug}>{c.short}</Link>
                   );
                 })}
               </div>
             </div>
-            <Link href="/leadership" onClick={() => setOpen(false)}>Leadership</Link>
-            <Link href="/career" onClick={() => setOpen(false)}>Career</Link>
-            <Link href="/feedback" onClick={() => setOpen(false)}>Feedback</Link>
-            <Link href="/contact" onClick={() => setOpen(false)}>Contact</Link>
+            <Link href="/leadership">Leadership</Link>
+            <Link href="/career">Career</Link>
+            <Link href="/feedback">Feedback</Link>
+            <Link href="/contact">Contact</Link>
           </nav>
           <div className="nav-actions">
             <button className="search-btn" aria-label="Search" onClick={() => {
@@ -92,6 +92,37 @@ export default function Header() {
           </div>
         </div>
       </div>
+      <nav className={`nav nav-mobile${open ? " open" : ""}`}>
+        <Link href="/" onClick={() => setOpen(false)}>Home</Link>
+        <Link href="/about" onClick={() => setOpen(false)}>About</Link>
+        <div className="dd">
+          <Link href="/companies" onClick={() => setOpen(false)}>Companies</Link>
+          <div className="dd-menu">
+            {companies.map((c) => {
+              const subs = subMenuItems[c.slug];
+              if (subs) {
+                return (
+                  <div key={c.slug} className="dd-sub">
+                    <Link href={`/companies/${c.slug}`} data-company={c.slug} onClick={() => setOpen(false)}>{c.short}</Link>
+                    <div className="dd-sub-menu">
+                      {subs.map((s) => (
+                        <Link key={s.href} href={s.href} onClick={() => setOpen(false)}>{s.label}</Link>
+                      ))}
+                    </div>
+                  </div>
+                );
+              }
+              return (
+                <Link key={c.slug} href={`/companies/${c.slug}`} data-company={c.slug} onClick={() => setOpen(false)}>{c.short}</Link>
+              );
+            })}
+          </div>
+        </div>
+        <Link href="/leadership" onClick={() => setOpen(false)}>Leadership</Link>
+        <Link href="/career" onClick={() => setOpen(false)}>Career</Link>
+        <Link href="/feedback" onClick={() => setOpen(false)}>Feedback</Link>
+        <Link href="/contact" onClick={() => setOpen(false)}>Contact</Link>
+      </nav>
     </header>
   );
 }
