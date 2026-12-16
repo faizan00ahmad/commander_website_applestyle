@@ -20,7 +20,7 @@ const subMenuItems: Record<string, { label: string; href: string }[]> = {
   })),
   "mak-ag": categoryItems.map((c) => ({
     label: c.label,
-    href: `/companies/mak-ag/catalogue/`,
+    href: `/companies/mak-ag/catalogue/#${c.slug}`,
   })),
 };
 
@@ -30,10 +30,10 @@ export default function Header() {
   return (
     <header className="header">
       <div className="header-row">
-        <Link href="/" className="header-logo-pill">
-          <img src={asset("/img/commander-logo.png")} alt="Commander Group" />
-        </Link>
-        <div className="header-nav-pill">
+        <div className="header-pill">
+          <Link href="/" className="header-logo">
+            <img src={asset("/img/commander-logo.png")} alt="Commander Group" />
+          </Link>
           <nav className="nav nav-desktop">
             <Link href="/">Home</Link>
             <Link href="/about">About</Link>

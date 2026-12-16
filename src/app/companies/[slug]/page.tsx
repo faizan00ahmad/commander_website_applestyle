@@ -146,31 +146,6 @@ export default function CompanyPage({ params }: { params: { slug: string } }) {
         </section>
       )}
 
-      {/* ── About Card ── */}
-      <section className="inner-section">
-        <div className="container">
-          <Reveal>
-            <div className="co-intro-card">
-              <div className="co-intro-left">
-                {co.logo && (
-                  <div className="co-intro-logo">
-                    <img src={asset(co.logo)} alt={co.short} />
-                  </div>
-                )}
-                <p className="intro-eyebrow">About {co.short}</p>
-                <h2 style={{ fontSize: "clamp(24px, 3.5vw, 36px)", fontWeight: 700, letterSpacing: "-0.02em", marginBottom: 20, lineHeight: 1.2 }}>What we do</h2>
-                {co.description.map((p, i) => (
-                  <p key={i} className="co-intro-para">{p}</p>
-                ))}
-              </div>
-              <div className={`co-intro-img${co.logo ? " co-intro-img--logo" : ""}`}>
-                <img src={asset(co.logo || co.cover)} alt={co.name} />
-              </div>
-            </div>
-          </Reveal>
-        </div>
-      </section>
-
       {/* ── Capability Pillars ── */}
       {co.capabilities && co.capabilities.length > 0 && (
         <section className="inner-section inner-section--alt">
@@ -426,6 +401,31 @@ export default function CompanyPage({ params }: { params: { slug: string } }) {
           </div>
         </section>
       )}
+
+      {/* ── About Card ── */}
+      <section className="inner-section">
+        <div className="container">
+          <Reveal>
+            <div className="co-intro-card">
+              <div className="co-intro-left">
+                {co.logo && (
+                  <div className="co-intro-logo">
+                    <img src={asset(co.logo)} alt={co.short} />
+                  </div>
+                )}
+                <p className="intro-eyebrow">About {co.short}</p>
+                <h2 style={{ fontSize: "clamp(24px, 3.5vw, 36px)", fontWeight: 700, letterSpacing: "-0.02em", marginBottom: 20, lineHeight: 1.2 }}>What we do</h2>
+                {co.description.map((p, i) => (
+                  <p key={i} className="co-intro-para">{p}</p>
+                ))}
+              </div>
+              <div className={`co-intro-img${co.logo ? " co-intro-img--logo" : ""}`}>
+                <img src={asset(co.logo || co.cover)} alt={co.name} />
+              </div>
+            </div>
+          </Reveal>
+        </div>
+      </section>
 
       {/* ── Navigation ── */}
       <section className="inner-section inner-section--alt">

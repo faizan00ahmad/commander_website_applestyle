@@ -8,7 +8,27 @@ export default function CareerPage() {
   const [fileName, setFileName] = useState("");
   const [dragging, setDragging] = useState(false);
   const [guideOpen, setGuideOpen] = useState(false);
+  const [submitted, setSubmitted] = useState(false);
+  const [tokenId, setTokenId] = useState("");
+  const [applicantName, setApplicantName] = useState("");
   const fileRef = useRef<HTMLInputElement>(null);
+
+  const generateToken = () => {
+    const now = new Date();
+    const yr = now.getFullYear();
+    const seq = String(Math.floor(Math.random() * 9000) + 1000);
+    return `CMD-${yr}-${seq}`;
+  };
+
+  const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+    const form = e.currentTarget;
+    const name = (form.querySelector('input[type="text"]') as HTMLInputElement)?.value || "Applicant";
+    setApplicantName(name);
+    setTokenId(generateToken());
+    setSubmitted(true);
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
 
   const handleDrop = (e: DragEvent) => {
     e.preventDefault();
@@ -46,9 +66,42 @@ export default function CareerPage() {
         </div>
       </section>
 
-      {/* ── Application Form ── */}
+      {/* ── Application Form / Confirmation ── */}
       <section className="inner-section">
         <div className="container" style={{ maxWidth: 720 }}>
+          {submitted ? (
+            <Reveal>
+              <div className="career-confirmation">
+                <div className="career-confirmation-icon">
+                  <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" style={{ width: 64, height: 64 }}>
+                    <circle cx="32" cy="32" r="30" stroke="var(--accent)" strokeWidth="2.5" fill="rgba(61,184,106,0.1)" />
+                    <path d="M20 33L28 41L44 25" stroke="var(--accent)" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
+                  </svg>
+                </div>
+                <h2 style={{ fontSize: "clamp(24px, 3.5vw, 34px)", fontWeight: 700, letterSpacing: "-0.02em", marginBottom: 8 }}>
+                  Thank You, {applicantName}!
+                </h2>
+                <p style={{ fontSize: 16, color: "var(--fg-dim)", lineHeight: 1.6, marginBottom: 24 }}>
+                  We have received your application. Our HR team will review your CV and get back to you within 5-7 working days.
+                </p>
+                <div className="career-token-card">
+                  <p style={{ fontSize: 13, color: "var(--fg-dim)", marginBottom: 8, textTransform: "uppercase", letterSpacing: "0.08em", fontWeight: 600 }}>Your Application Token ID</p>
+                  <span className="career-token-id">{tokenId}</span>
+                  <p style={{ fontSize: 13, color: "var(--fg-dim)", marginTop: 12, lineHeight: 1.5 }}>
+                    Please save this token ID for your records. You can use it to reference your application when contacting us.
+                  </p>
+                </div>
+                <button
+                  className="btn btn-secondary"
+                  style={{ marginTop: 24 }}
+                  onClick={() => { setSubmitted(false); setFileName(""); }}
+                >
+                  Submit Another Application
+                </button>
+              </div>
+            </Reveal>
+          ) : (
+          <>
           <Reveal>
             <div style={{ textAlign: "center", marginBottom: 32 }}>
               <p className="intro-eyebrow">Apply Now</p>
@@ -58,7 +111,7 @@ export default function CareerPage() {
 
           <Reveal>
             <div className="contact-form">
-              <form>
+              <form onSubmit={handleSubmit}>
                 <div className="form-row">
                   <div className="form-group">
                     <label>Full Name</label>
@@ -135,6 +188,8 @@ export default function CareerPage() {
               </button>
             </div>
           </Reveal>
+          </>
+          )}
         </div>
       </section>
 

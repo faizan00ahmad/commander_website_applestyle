@@ -50,20 +50,12 @@ export default function Home() {
               <div className="intro-text">
                 <p className="intro-eyebrow">Who We Are</p>
                 <h2>One Group. Specialized Businesses. Shared Commitment to Progress.</h2>
-                <div className="intro-highlights intro-highlights--center">
-                  <div className="intro-highlight">
-                    <span className="intro-highlight-num"><Counter value={30} suffix="+" /></span>
-                    <span className="intro-highlight-label">Years</span>
-                  </div>
-                  <div className="intro-highlight">
-                    <span className="intro-highlight-num"><Counter value={6} /></span>
-                    <span className="intro-highlight-label">Companies</span>
-                  </div>
-                  <div className="intro-highlight">
-                    <span className="intro-highlight-num"><Counter value={500} suffix="+" /></span>
-                    <span className="intro-highlight-label">Team</span>
-                  </div>
-                </div>
+                <p className="intro-lead">
+                  Our companies bring specialized capabilities to distinct markets, from agrochemical formulation and agricultural distribution to LPG operations, united by trusted relationships and responsible operations.
+                </p>
+                <p className="intro-sub">
+                  With ISO-certified manufacturing facilities and a team of over 500 professionals, we serve thousands of farmers and businesses, delivering expertise, reliability, and long-term value across every sector we operate in.
+                </p>
               </div>
             </Reveal>
             <Reveal>
@@ -94,6 +86,30 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* ── Intro Stats Bar ── */}
+      <div className="stats-bar stats-bar--intro">
+        <div className="stats-grid-home">
+          <Reveal>
+            <div className="stat-block-home">
+              <span className="stat-value-home"><Counter value={30} suffix="+" /></span>
+              <span className="stat-label-home">Years</span>
+            </div>
+          </Reveal>
+          <Reveal>
+            <div className="stat-block-home">
+              <span className="stat-value-home"><Counter value={6} /></span>
+              <span className="stat-label-home">Companies</span>
+            </div>
+          </Reveal>
+          <Reveal>
+            <div className="stat-block-home">
+              <span className="stat-value-home"><Counter value={500} suffix="+" /></span>
+              <span className="stat-label-home">Team</span>
+            </div>
+          </Reveal>
+        </div>
+      </div>
 
       {/* ── Company Cards (Sticky Stack) ── */}
       <section className="cc-stack">

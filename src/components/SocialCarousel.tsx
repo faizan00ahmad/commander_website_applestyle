@@ -17,7 +17,7 @@ const CATEGORIES = ["Group Documentary", "Field Results", "Events"] as const;
 const AUTO_INTERVAL = 4000;
 
 export default function SocialCarousel() {
-  const [activeCategory, setActiveCategory] = useState<string>(CATEGORIES[0]);
+  const [activeCategory, setActiveCategory] = useState<string>("Events");
   const [currentIndex, setCurrentIndex] = useState(0);
   const [playing, setPlaying] = useState(false);
   const autoRef = useRef<ReturnType<typeof setInterval> | null>(null);
