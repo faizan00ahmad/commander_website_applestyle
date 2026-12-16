@@ -5,7 +5,7 @@ import Reveal from "@/components/Reveal";
 import Counter from "@/components/Counter";
 import HeroVisual from "@/components/motion/HeroVisual";
 import LeaderSlider from "@/components/LeaderSlider";
-import ExploreProducts from "@/components/ExploreProducts";
+
 import SocialCarousel from "@/components/SocialCarousel";
 import SocialGallery from "@/components/SocialGallery";
 import { companies, stats, chairman } from "@/content/data";
@@ -177,9 +177,6 @@ export default function Home() {
           ]} />
         </div>
       </section>
-
-      {/* ── Explore Products ── */}
-      <ExploreProducts />
 
       {/* ── Social Media Gallery — Close-Peek Carousel ── */}
       <SocialCarousel />

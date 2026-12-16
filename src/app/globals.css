@@ -149,8 +149,22 @@ body::after {
     padding: 10px var(--gutter);
   }
   .header-inner {
-    max-width: var(--max); margin: 0 auto; padding: 0 24px 0 18px;
-    display: flex; align-items: center; justify-content: space-between; height: 56px;
+    max-width: var(--max); margin: 0 auto;
+    display: flex; align-items: center; gap: 12px; height: 56px;
+  }
+  .header-logo-pill {
+    display: flex; align-items: center; justify-content: center;
+    height: 56px; padding: 0 18px;
+    border-radius: 999px;
+    background: #ffffff;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.12);
+    flex-shrink: 0;
+    transition: box-shadow 0.3s;
+  }
+  .header-nav-pill {
+    flex: 1; min-width: 0;
+    display: flex; align-items: center; justify-content: space-between;
+    height: 56px; padding: 0 20px;
     border-radius: 999px;
     backdrop-filter: saturate(180%) blur(40px);
     -webkit-backdrop-filter: saturate(180%) blur(40px);
@@ -159,7 +173,7 @@ body::after {
     box-shadow: 0 4px 24px rgba(0,0,0,0.2);
     transition: background 0.3s, border-color 0.3s, box-shadow 0.3s;
   }
-  [data-theme="light"] .header-inner {
+  [data-theme="light"] .header-nav-pill {
     background: rgba(255,255,255,0.65);
     border-color: rgba(0,0,0,0.06);
     box-shadow: 0 4px 24px rgba(0,0,0,0.08);
@@ -1897,56 +1911,7 @@ body::after {
   .product-search-card-info h4 { font-size: 15px; font-weight: 600; margin: 0 0 4px; }
   .product-search-card-info p { font-size: 12px; color: var(--fg-dim); margin: 4px 0 0; line-height: 1.4; }
 
-  /* ── Explore Products (Home) ── */
-  .explore-products { padding: 80px 0; }
-  .explore-category { margin-bottom: 48px; }
-  .explore-category-header {
-    display: flex; justify-content: space-between; align-items: center;
-    margin-bottom: 20px; padding-bottom: 12px;
-    border-bottom: 1px solid var(--glass-border);
-  }
-  .explore-category-title {
-    font-size: clamp(20px, 2.5vw, 28px); font-weight: 700;
-    letter-spacing: -0.02em; margin: 0;
-  }
-  .explore-category-count {
-    font-size: 13px; font-weight: 600; color: var(--fg-dim);
-    margin-left: 12px;
-  }
-  .explore-view-all {
-    display: inline-flex; align-items: center; gap: 6px;
-    font-size: 14px; font-weight: 600; color: var(--accent, #3db86a);
-    text-decoration: none; transition: gap 0.2s;
-  }
-  .explore-view-all:hover { gap: 10px; }
-  .explore-scroll {
-    display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 16px;
-  }
-  .explore-card {
-    text-decoration: none; color: var(--fg);
-    transition: transform 0.2s;
-  }
-  .explore-card:hover { transform: translateY(-4px); }
-  .explore-card-img {
-    aspect-ratio: 3/4; background: #fff; border-radius: var(--radius-sm);
-    overflow: hidden; display: flex; align-items: center; justify-content: center;
-    padding: 12px; border: 1px solid var(--glass-border);
-    position: relative;
-  }
-  .explore-card-img::after {
-    content: "";
-    position: absolute; inset: -50%; width: 200%; height: 200%;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='120'%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' font-family='Inter,Arial,sans-serif' font-size='18' font-weight='600' fill='%23888' opacity='0.5'%3ECommander Group%3C/text%3E%3C/svg%3E");
-    background-size: 260px 120px;
-    transform: rotate(-35deg);
-    pointer-events: none; z-index: 1;
-  }
-  .explore-card-img img { max-width: 100%; max-height: 100%; object-fit: contain; }
-  .explore-card-info { padding: 10px 4px 0; }
-  .explore-card-info h4 { font-size: 14px; font-weight: 600; margin: 0; }
-  .explore-card-size { font-size: 12px; color: var(--fg-dim); }
   @media (max-width: 600px) {
-    .explore-scroll { grid-template-columns: repeat(2, 1fr); gap: 12px; }
     .product-search-grid { grid-template-columns: 1fr; }
   }
 
@@ -2173,10 +2138,12 @@ body::after {
 /* ── Responsive ── */
 @media (max-width: 1100px) {
   .menu-btn { display: flex; align-items: center; justify-content: center; }
+  .header-nav-pill { padding: 0 14px; }
   .nav {
     position: fixed; top: 76px; left: 0; right: 0; flex-direction: column; gap: 0; padding: 16px;
     background: rgba(10,10,26,0.92); backdrop-filter: blur(24px); -webkit-backdrop-filter: blur(24px);
     border-bottom: 1px solid var(--glass-border); display: none;
+    border-radius: 0 0 var(--radius-sm) var(--radius-sm);
   }
   [data-theme="light"] .nav { background: rgba(240,242,245,0.92); }
   .nav.open { display: flex; }
