@@ -10,6 +10,7 @@ const categoryItems = [
   { label: "Insecticide", slug: "insecticide" },
   { label: "Crop Nutrition", slug: "crop-nutrition" },
   { label: "Soil Conditioner", slug: "soil-conditioner" },
+  { label: "Seed Treatment", slug: "seed-treatment" },
 ];
 
 const subMenuItems: Record<string, { label: string; href: string }[]> = {
@@ -19,7 +20,7 @@ const subMenuItems: Record<string, { label: string; href: string }[]> = {
   })),
   "mak-ag": categoryItems.map((c) => ({
     label: c.label,
-    href: `/companies/mak-ag/catalogue/${c.slug}`,
+    href: `/companies/mak-ag/catalogue/`,
   })),
 };
 

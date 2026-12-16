@@ -13,7 +13,7 @@ export default function Counter({ value, suffix = "", plain = false }: { value: 
       if (!e.isIntersecting) return;
       io.disconnect();
       const t0 = performance.now();
-      const dur = 2000;
+      const dur = 3500;
       const tick = (t: number) => {
         const p = Math.min((t - t0) / dur, 1);
         const eased = 1 - Math.pow(1 - p, 3);

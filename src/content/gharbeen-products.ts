@@ -1,4 +1,4 @@
-export type GharbeenCategory = "Fungicide" | "Herbicide" | "Insecticide" | "Crop Nutrition" | "Soil Conditioner";
+export type GharbeenCategory = "Fungicide" | "Herbicide" | "Insecticide" | "Crop Nutrition" | "Soil Conditioner" | "Seed Treatment";
 
 export type GharbeenProduct = {
   name: string;
@@ -11,7 +11,7 @@ export type GharbeenProduct = {
 };
 
 export const gharbeenCategories: GharbeenCategory[] = [
-  "Fungicide", "Herbicide", "Insecticide", "Crop Nutrition", "Soil Conditioner",
+  "Fungicide", "Herbicide", "Insecticide", "Crop Nutrition", "Soil Conditioner", "Seed Treatment",
 ];
 
 export const gharbeenProducts: GharbeenProduct[] = [

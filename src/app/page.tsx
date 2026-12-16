@@ -4,10 +4,9 @@ import Link from "next/link";
 import Reveal from "@/components/Reveal";
 import Counter from "@/components/Counter";
 import HeroVisual from "@/components/motion/HeroVisual";
-import LeaderSlider from "@/components/LeaderSlider";
 import SocialCarousel from "@/components/SocialCarousel";
 import SocialGallery from "@/components/SocialGallery";
-import { companies, stats, chairman } from "@/content/data";
+import { companies, stats } from "@/content/data";
 
 export default function Home() {
   return (
@@ -51,20 +50,14 @@ export default function Home() {
               <div className="intro-text">
                 <p className="intro-eyebrow">Who We Are</p>
                 <h2>One Group. Specialized Businesses. Shared Commitment to Progress.</h2>
-                <p className="intro-lead">
-                  Our companies bring specialized capabilities to distinct markets, from agrochemical formulation and agricultural distribution to LPG operations, united by trusted relationships and responsible operations.
-                </p>
-                <p className="intro-sub">
-                  With ISO-certified manufacturing facilities and a team of over 500 professionals, we serve thousands of farmers and businesses, delivering expertise, reliability, and long-term value across every sector we operate in.
-                </p>
-                <div className="intro-highlights">
+                <div className="intro-highlights intro-highlights--center">
+                  <div className="intro-highlight">
+                    <span className="intro-highlight-num"><Counter value={30} suffix="+" /></span>
+                    <span className="intro-highlight-label">Years</span>
+                  </div>
                   <div className="intro-highlight">
                     <span className="intro-highlight-num"><Counter value={6} /></span>
                     <span className="intro-highlight-label">Companies</span>
-                  </div>
-                  <div className="intro-highlight">
-                    <span className="intro-highlight-num"><Counter value={30} /></span>
-                    <span className="intro-highlight-label">Years</span>
                   </div>
                   <div className="intro-highlight">
                     <span className="intro-highlight-num"><Counter value={500} suffix="+" /></span>
@@ -132,49 +125,6 @@ export default function Home() {
             </div>
           </div>
         ))}
-      </section>
-
-      {/* ── Leadership Preview ── */}
-      <section className="leadership">
-        <div className="container">
-          <Reveal>
-            <div style={{ textAlign: "center", marginBottom: 8 }}>
-              <p className="intro-eyebrow">Leadership</p>
-              <h2 style={{ fontSize: "clamp(26px, 3.5vw, 38px)", fontWeight: 700, letterSpacing: "-0.02em" }}>
-                The people behind Commander
-              </h2>
-              <p style={{ fontSize: 16, color: "var(--fg-dim)", maxWidth: 520, margin: "12px auto 0", lineHeight: 1.6 }}>
-                Led by visionaries with decades of experience across agriculture, petrochemicals, and energy.
-              </p>
-            </div>
-          </Reveal>
-          <LeaderSlider slides={[
-            {
-              name: chairman.name,
-              role: chairman.role,
-              message: chairman.letter[0],
-              image: asset("/img/ceo.gif"),
-            },
-            {
-              name: chairman.bios[0].name,
-              role: chairman.bios[0].role,
-              message: chairman.bios[0].paras[0],
-              initials: "UR",
-            },
-            {
-              name: chairman.bios[1].name,
-              role: chairman.bios[1].role,
-              message: chairman.bios[1].paras[0],
-              initials: "SR",
-            },
-            {
-              name: chairman.bios[2].name,
-              role: chairman.bios[2].role,
-              message: chairman.bios[2].paras[0],
-              initials: "ZU",
-            },
-          ]} />
-        </div>
       </section>
 
       {/* ── Social Media Gallery — Close-Peek Carousel ── */}

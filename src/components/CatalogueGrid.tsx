@@ -34,15 +34,21 @@ export default function CatalogueGrid({ query = "" }: { query?: string }) {
     <>
       {gharbeenCategories.map((cat) => {
         const items = gharbeenProducts.filter((p) => p.category === cat);
-        if (items.length === 0) return null;
         return (
           <div key={cat} id={cat.toLowerCase().replace(/\s+/g, "-")} style={{ marginBottom: 56 }}>
             <Reveal>
               <div className="catalogue-preview-header">
                 <h3><HighlightText text={cat} query={q} /></h3>
-                <span className="catalogue-preview-count">{items.length} Products</span>
+                <span className="catalogue-preview-count">{items.length > 0 ? `${items.length} Products` : "Coming Soon"}</span>
               </div>
             </Reveal>
+            {items.length === 0 ? (
+              <Reveal>
+                <div style={{ padding: "40px 24px", textAlign: "center", color: "var(--fg-dim)", fontSize: 15, background: "var(--glass-bg)", borderRadius: 32, border: "1px solid var(--glass-border)" }}>
+                  Products coming soon. Stay tuned for updates.
+                </div>
+              </Reveal>
+            ) : (
             <div className="catalogue-grid">
               {items.map((p) => {
                 const matched = q.length >= 1 && isMatch(p, q);
@@ -69,6 +75,7 @@ export default function CatalogueGrid({ query = "" }: { query?: string }) {
                 );
               })}
             </div>
+            )}
           </div>
         );
       })}

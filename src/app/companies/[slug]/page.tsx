@@ -120,6 +120,18 @@ export default function CompanyPage({ params }: { params: { slug: string } }) {
                 <div className="mv-card">
                   <div className="mv-icon">
                     <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M24 4L30 16H42L32 24L36 38L24 30L12 38L16 24L6 16H18L24 4Z" stroke="var(--accent)" strokeWidth="2" fill="none" />
+                      <path d="M24 12L28 20H36L30 25L32 34L24 28L16 34L18 25L12 20H20L24 12Z" fill="var(--accent)" opacity="0.2" />
+                    </svg>
+                  </div>
+                  <h3>Our Vision</h3>
+                  <p>{co.vision}</p>
+                </div>
+              </Reveal>
+              <Reveal>
+                <div className="mv-card">
+                  <div className="mv-icon">
+                    <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
                       <circle cx="24" cy="24" r="22" stroke="var(--accent)" strokeWidth="2" fill="none" />
                       <circle cx="24" cy="24" r="14" stroke="var(--accent)" strokeWidth="2" fill="none" />
                       <circle cx="24" cy="24" r="6" fill="var(--accent)" />
@@ -127,18 +139,6 @@ export default function CompanyPage({ params }: { params: { slug: string } }) {
                   </div>
                   <h3>Our Mission</h3>
                   <p>{co.mission}</p>
-                </div>
-              </Reveal>
-              <Reveal>
-                <div className="mv-card">
-                  <div className="mv-icon">
-                    <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-                      <path d="M24 4L30 16H42L32 24L36 38L24 30L12 38L16 24L6 16H18L24 4Z" stroke="var(--accent)" strokeWidth="2" fill="none" />
-                      <path d="M24 12L28 20H36L30 25L32 34L24 28L16 34L18 25L12 20H20L24 12Z" fill="var(--accent)" opacity="0.2" />
-                    </svg>
-                  </div>
-                  <h3>Our Vision</h3>
-                  <p>{co.vision}</p>
                 </div>
               </Reveal>
             </div>

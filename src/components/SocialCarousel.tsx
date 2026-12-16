@@ -20,7 +20,6 @@ export default function SocialCarousel() {
   const [activeCategory, setActiveCategory] = useState<string>(CATEGORIES[0]);
   const [currentIndex, setCurrentIndex] = useState(0);
   const [playing, setPlaying] = useState(false);
-  const [autoPaused, setAutoPaused] = useState(false);
   const autoRef = useRef<ReturnType<typeof setInterval> | null>(null);
 
   const filtered = socialGalleryVideos.filter((v) => v.category === activeCategory);
@@ -48,7 +47,7 @@ export default function SocialCarousel() {
   }, [activeCategory]);
 
   useEffect(() => {
-    if (autoPaused || playing) {
+    if (playing) {
       if (autoRef.current) clearInterval(autoRef.current);
       return;
     }
@@ -56,7 +55,7 @@ export default function SocialCarousel() {
     return () => {
       if (autoRef.current) clearInterval(autoRef.current);
     };
-  }, [autoPaused, playing, next]);
+  }, [playing, next]);
 
   const handleTileClick = (i: number) => {
     if (i === currentIndex) {
@@ -74,12 +73,12 @@ export default function SocialCarousel() {
     <section className="social-carousel-section">
       <div className="sc-card">
         <div className="sc-intro">
-          <span className="sc-eyebrow">FOLLOW US</span>
+          <span className="sc-eyebrow">FOLLOW OUR SOCIAL MEDIA</span>
           <h2 className="sc-title">
             Social Media <span>Gallery</span>
           </h2>
           <p className="sc-desc">
-            Latest videos from our social media — group documentary, field results, and events.
+            Discover real field results, innovative solutions, product demos, farmer success stories and memorable moments from Commander Group.
           </p>
         </div>
 
@@ -164,14 +163,6 @@ export default function SocialCarousel() {
           <p className="sc-current-cat">
             Commander Group · <span>{current?.category}</span>
           </p>
-          <div className="sc-controls">
-            <button
-              className="sc-ctrl"
-              onClick={() => setAutoPaused(!autoPaused)}
-            >
-              {autoPaused ? "▶ Resume slideshow" : "Ⅱ Pause slideshow"}
-            </button>
-          </div>
         </div>
       </div>
     </section>
